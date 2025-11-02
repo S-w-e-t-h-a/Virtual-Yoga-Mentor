@@ -1,0 +1,14 @@
+{
+  "name": "yogaintellij-main",
+  "version": "1.0.0",
+  "description": "![image](https://i9.ytimg.com/vi_webp/r0kf7guMBDI/mq1.webp?sqp=CKCar7UG-oaymwEmCMACELQB8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGH8gVCgTMA8=&rs=AOn4CLA3hM8L1pE4zZG-cU5qJL08oHGRIw)  <br> [project explanation](https://www.youtube.com/watch?v=fiDaAc7z_kQ)",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
+
